@@ -1,0 +1,22 @@
+# Directorio de Visual Studio (Local)
+/.vs/
+
+# Resultados de Compilación y Carpetas Temporales
+*/[Bb]in/
+*/[Oo]bj/
+*.pdb
+*.suo
+*.user
+*.bak
+*.log
+
+# Paquetes NuGet
+/packages/ # Si tienes una carpeta global de paquetes en la raíz de la solución.
+
+# Archivos de ASP.NET Core y Web
+appsettings.Development.json # Configuración sensible o local de desarrollo
+wwwroot/lib/ # Si usas Bower o NPM para dependencias front-end
+
+# Otros archivos de proyecto y solución
+*.resharper
+*.vssscc
